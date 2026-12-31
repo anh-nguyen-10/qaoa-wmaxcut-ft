@@ -1,7 +1,7 @@
 {
   "graph": "data/notebook6.json",
   "index_base": 0,
-  "p": 1,
+  "p": 3,
   "steps": 50,
   "training_shots": null,
   "shots": 1024,
