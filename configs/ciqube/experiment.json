@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/swati1729/CI-QuBe",
+  "source_ref": "main",
+  "data_dir": "data/ciqube_8_12_16",
+  "config_dir": "configs/ciqube",
+  "sizes": [8, 12, 16],
+  "graphs_per_size": 10,
+  "dataset_seed": 42,
+  "simulators": ["pennylane", "pennylane_qng", "qiskit"],
+  "profiles": {
+    "pilot": {"sizes": [8], "depths": [1], "seeds": [42], "qpu_steps": 5},
+    "full": {"sizes": [8, 12, 16], "depths": [1, 2, 3, 4], "seeds": [42, 43, 44], "qpu_steps": 50}
+  },
+  "qpu": {
+    "shots": 1024,
+    "initialization": "linear",
+    "learning_rate": 0.1,
+    "perturbation": 0.1,
+    "poll_interval": 30,
+    "max_wait_seconds": 7200,
+    "providers": {
+      "quafu": {"target": "Shenglian", "max_qubits": null, "compiler": "quarkcircuit"},
+      "qi": {"target": "Tuna-17", "max_qubits": 17, "compiler": "quarkcircuit"}
+    }
+  }
+}

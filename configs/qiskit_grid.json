@@ -1,0 +1,12 @@
+{
+  "graph": "data/notebook6.json",
+  "index_base": 0,
+  "p": 1,
+  "training_shots": null,
+  "shots": 1024,
+  "seed": 42,
+  "framework": "qiskit",
+  "optimizer": "grid",
+  "initialization": "uniform",
+  "grid_size": 30
+}

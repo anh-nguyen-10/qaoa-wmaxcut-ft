@@ -1,0 +1,14 @@
+{
+  "graph": "data/notebook6.json",
+  "index_base": 0,
+  "p": 4,
+  "steps": 50,
+  "training_shots": null,
+  "shots": 1024,
+  "seed": 42,
+  "framework": "pennylane",
+  "optimizer": "adagrad",
+  "learning_rate": 0.5,
+  "initialization": "near_zero",
+  "device": "lightning.qubit"
+}

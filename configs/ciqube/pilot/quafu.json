@@ -1,0 +1,36 @@
+{
+  "shots": 1024,
+  "initialization": "linear",
+  "learning_rate": 0.1,
+  "perturbation": 0.1,
+  "poll_interval": 30,
+  "max_wait_seconds": 7200,
+  "target": "Shenglian",
+  "max_qubits": null,
+  "compiler": "quarkcircuit",
+  "provider": "quafu",
+  "data_dir": "data/ciqube_8_12_16_pilot",
+  "graph_files": [
+    "ciqube_n08_00.json",
+    "ciqube_n08_01.json",
+    "ciqube_n08_02.json",
+    "ciqube_n08_03.json",
+    "ciqube_n08_04.json",
+    "ciqube_n08_05.json",
+    "ciqube_n08_06.json",
+    "ciqube_n08_07.json",
+    "ciqube_n08_08.json",
+    "ciqube_n08_09.json"
+  ],
+  "index_base": 0,
+  "sizes": [
+    8
+  ],
+  "depths": [
+    1
+  ],
+  "seeds": [
+    42
+  ],
+  "steps": 5
+}

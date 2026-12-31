@@ -1,0 +1,16 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.token
+credentials.json
+results/*
+!results/README.md
+tests/*
+docs/*
+.vscode/
+*.pyc

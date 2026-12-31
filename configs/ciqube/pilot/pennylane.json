@@ -1,0 +1,12 @@
+{
+  "base_config": "configs/pennylane.json",
+  "data_dir": "data/ciqube_8_12_16_pilot",
+  "pattern": "*.json",
+  "index_base": 0,
+  "depths": [
+    1
+  ],
+  "seeds": [
+    42
+  ]
+}

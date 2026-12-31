@@ -1,0 +1,17 @@
+{
+  "base_config": "configs/pennylane_qng.json",
+  "data_dir": "data/ciqube_8_12_16_full",
+  "pattern": "*.json",
+  "index_base": 0,
+  "depths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

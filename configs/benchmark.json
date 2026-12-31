@@ -1,0 +1,8 @@
+{
+  "base_config": "configs/pennylane.json",
+  "data_dir": "data",
+  "pattern": "*.json",
+  "index_base": 0,
+  "depths": [1, 2, 3, 4],
+  "seeds": [42, 43, 44]
+}

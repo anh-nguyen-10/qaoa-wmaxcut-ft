@@ -1,0 +1,46 @@
+{
+  "selection": {
+    "source": "https://github.com/swati1729/CI-QuBe",
+    "source_ref": "main",
+    "sizes": [
+      8,
+      12,
+      16
+    ],
+    "graphs_per_size": 10,
+    "dataset_seed": 42
+  },
+  "source_commit": "8c1fdb5edff593b54644aab73d70252e80f18c83",
+  "graphs": {
+    "ciqube_n08_00.json": "69706cf3e2c542e4f3ce9e800ab8924e980f3ea8a26afe7b9680cd2d4a18c417",
+    "ciqube_n08_01.json": "d0ef7fa40fc67d92f19919c794406a48585aae1bf227f9d225b26a6a7da1c4ec",
+    "ciqube_n08_02.json": "8899a1844fd5f87042d5c6db52e70254602402215fbc6708726bfd26d5559856",
+    "ciqube_n08_03.json": "7d3a42851d2115bcdda09005a56921a8e6d17364ef19a6b28a8490748894d6d3",
+    "ciqube_n08_04.json": "13f58e5dcc786c92879873af92043e92a515048fc7d2c92e6befc64962e80405",
+    "ciqube_n08_05.json": "b65810b300df4b84fbbcc35e24687def5e37ab1e7f9c2d519a2cda42f2c58f40",
+    "ciqube_n08_06.json": "9ee5bb6c344f2af3625619a7f09e51e240685d5fad71491708626fb4d8571313",
+    "ciqube_n08_07.json": "6fd95abec5a3a8f61c7b0a7a3cd37423e1e535a8564519b4b2a2332909bce5e7",
+    "ciqube_n08_08.json": "4bbb649a53a0c28e3bd1b9b28962d204f0533745d867e8d6b70821e5fe6faaa1",
+    "ciqube_n08_09.json": "2f64e32ee51f467c7b0d98aa062987ab5657873402680f4adee7f2cec54e0c58",
+    "ciqube_n12_00.json": "545b47702301d6f42e40d7d614b5cb360f306b4597ee53051bce4c4115549707",
+    "ciqube_n12_01.json": "65eda89329fed40e1dbd29ee136b4e7a7515ef464c8c64231758022607ec3937",
+    "ciqube_n12_02.json": "bb8b63052d16a118e9f05f289ebb4e05e5975ff7392d4b3ee231a83ba1c15449",
+    "ciqube_n12_03.json": "b2892e6c4ad97c1cab2a51fd7be7f85bcabaf7054c29da69dab781467c504884",
+    "ciqube_n12_04.json": "ddcd77f2e5b9d936cc20af173db8e02afebe379843d1ea3943e1f8942ad75207",
+    "ciqube_n12_05.json": "225fbfe11cffee9ab56b9135b535581612f76ca498b8d8149936b6cd73c4a0c3",
+    "ciqube_n12_06.json": "a0cdd6e2f44f2e1ce5e3c53b72c4969a7edccd7cbd138d11df7e632906b77356",
+    "ciqube_n12_07.json": "b33d7706d2303cc75e98374a5d88320968c4c747358a160356c33880f2225eda",
+    "ciqube_n12_08.json": "9f4d7fd2195c21a14c5837a28bd4712a5389122fb752b7ecb8913bd9bf72d079",
+    "ciqube_n12_09.json": "a3b947d6e79c49237143c9db3698623b9c98488fb69c561528d9562084c20f18",
+    "ciqube_n16_00.json": "29998a1cad0505fdf05f0d38a33741706445cbe502762fefd20f7ae3b3105f8d",
+    "ciqube_n16_01.json": "1b48da4e2496e14ea13159ef69e57a22523271a46a26a6ad08842825a061e801",
+    "ciqube_n16_02.json": "2c208f9378b487417f3178f96103f42b0bf21ce19fb520371572679b030a1ef6",
+    "ciqube_n16_03.json": "d83c9bd77c5cac583c48eebe80bc08fd779b86babcf01393460eaa407c4ae17b",
+    "ciqube_n16_04.json": "4d95ebfe441b6cfea0615e189f199a6738f750aacea7004afeff4a76c18a2a71",
+    "ciqube_n16_05.json": "b3554ba4ca58710a1c52968fb65d7ba5e34eec301ff22d0cb0ad8c0b09f7a48b",
+    "ciqube_n16_06.json": "5773da755ed38c3b4df845e31735dc3d554c8d3921c8ed03426af899b5b3c310",
+    "ciqube_n16_07.json": "98bb001f56b6814d8a36e8d99235b9ed62aa0451249e8eb23a5a6c8810754647",
+    "ciqube_n16_08.json": "2b8da67ea2d7da86ae334ec6152817e32ec4198689e29539ad0b5b3e1ae27920",
+    "ciqube_n16_09.json": "ea15e948b71218908ef2cae670f82209b23cb517f001ec64926571eaf64adfbe"
+  }
+}

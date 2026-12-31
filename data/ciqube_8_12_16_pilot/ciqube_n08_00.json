@@ -1,0 +1,60 @@
+{
+  "name": "ciqube_n08_00",
+  "n": 8,
+  "edges": [
+    [
+      0,
+      3,
+      7.0
+    ],
+    [
+      1,
+      3,
+      3.0
+    ],
+    [
+      1,
+      4,
+      7.0
+    ],
+    [
+      1,
+      5,
+      9.0
+    ],
+    [
+      2,
+      5,
+      5.0
+    ],
+    [
+      3,
+      7,
+      10.0
+    ],
+    [
+      4,
+      5,
+      9.0
+    ],
+    [
+      6,
+      7,
+      2.0
+    ]
+  ],
+  "source": "https://github.com/swati1729/CI-QuBe",
+  "source_commit": "8c1fdb5edff593b54644aab73d70252e80f18c83",
+  "source_file": "instanceLibrary/newGraph_1483.txt",
+  "source_sha256": "c4e33a2b6b97d635dba3027caf6fb50087388ef242ae1514d59025244b1aea3d",
+  "source_nodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

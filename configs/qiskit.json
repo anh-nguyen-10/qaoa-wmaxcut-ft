@@ -1,0 +1,18 @@
+{
+  "graph": "data/notebook6.json",
+  "index_base": 0,
+  "p": 1,
+  "steps": 100,
+  "training_shots": null,
+  "shots": 1024,
+  "seed": 42,
+  "framework": "qiskit",
+  "optimizer": "adam",
+  "learning_rate": 0.05,
+  "initialization": "uniform",
+  "epsilon": 0.001,
+  "beta_1": 0.9,
+  "beta_2": 0.999,
+  "noise_factor": 1e-8,
+  "tol": 0.0
+}
